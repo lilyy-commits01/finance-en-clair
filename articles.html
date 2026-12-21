@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Des articles pour comprendre la finance, la banque, la monnaie et l'économie.">
+    <title>Articles | Finance en clair</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/articles.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Finance en clair — accueil">Finance en clair</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation-principale" aria-label="Ouvrir le menu de navigation">
+          <span class="menu-toggle-lines" aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" id="navigation-principale" aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="articles.html" aria-current="page">Articles</a></li>
+            <li><a href="categories/finance-fondamentale.html">Finance fondamentale</a></li>
+            <li><a href="categories/banque-monnaie.html">Banque et monnaie</a></li>
+            <li><a href="categories/economie.html">Économie</a></li>
+            <li><a href="about.html">À propos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main-content" id="contenu">
+      <section class="page-intro-section">
+        <div class="container">
+          <p class="eyebrow">Bibliothèque</p>
+          <h1 class="page-heading">Articles pour y voir plus clair.</h1>
+          <p class="page-introduction">Des explications progressives, avec les notions importantes définies et les sources accessibles.</p>
+        </div>
+      </section>
+
+      <section class="article-directory section" aria-labelledby="titre-articles">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">À lire</p>
+              <h2 id="titre-articles">Explorer les articles</h2>
+            </div>
+          </div>
+          <div class="article-filters" id="filtres-articles" role="search" aria-label="Filtrer les articles" hidden>
+            <label class="search-field" for="recherche-articles">
+              <span>Rechercher</span>
+              <input id="recherche-articles" type="search" autocomplete="off" placeholder="Ex. inflation, prix…">
+            </label>
+            <label class="search-field" for="filtre-categorie">
+              <span>Thème</span>
+              <select id="filtre-categorie">
+                <option value="tout">Tous les thèmes</option>
+                <option value="finance-fondamentale">Finance fondamentale</option>
+                <option value="banque-monnaie">Banque et monnaie</option>
+                <option value="economie">Économie</option>
+              </select>
+            </label>
+            <button class="button button-secondary" id="effacer-filtres" type="button">Effacer les filtres</button>
+          </div>
+          <p class="search-status" id="statut-recherche" aria-live="polite">3 articles publiés.</p>
+          <p class="search-empty" id="aucun-resultat" hidden>Aucun article ne correspond à ces critères. Essayez un autre mot ou thème.</p>
+          <div class="article-list">
+            <article class="article-teaser" data-article-card data-category="finance-fondamentale">
+              <div class="article-teaser-category">Finance fondamentale · 6 min de lecture</div>
+              <h3><a href="articles/budget-epargne-investissement.html">Budget, épargne, investissement : quelles différences ?</a></h3>
+              <p>Trois notions complémentaires pour suivre son argent, préparer ses projets et comprendre les risques d’un placement.</p>
+              <a class="card-link" href="articles/budget-epargne-investissement.html">Lire l’article <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="article-teaser" data-article-card data-category="banque-monnaie">
+              <div class="article-teaser-category">Banque et monnaie · 6 min de lecture</div>
+              <h3><a href="articles/creation-monnaie-banques.html">Comment les banques créent-elles de la monnaie ?</a></h3>
+              <p>Comprendre le lien entre un crédit bancaire et le dépôt créé, sans croire que les banques peuvent prêter sans limite.</p>
+              <a class="card-link" href="articles/creation-monnaie-banques.html">Lire l’article <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="article-teaser" data-article-card data-category="economie">
+              <div class="article-teaser-category">Économie · 5 min de lecture</div>
+              <h3><a href="articles/comprendre-inflation.html">Qu’est-ce que l’inflation ? Comprendre la hausse des prix</a></h3>
+              <p>Pourquoi parle-t-on d’une hausse générale des prix, comment la mesure-t-on et pourquoi ne la ressent-on pas tous de la même façon ?</p>
+              <a class="card-link" href="articles/comprendre-inflation.html">Lire l’article <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-category-index" aria-labelledby="titre-categories">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Par sujet</p>
+              <h2 id="titre-categories">Les catégories</h2>
+            </div>
+          </div>
+          <div class="category-directory">
+            <section id="fondamentaux" class="category-directory-item" aria-labelledby="titre-fondamentaux">
+              <h3 id="titre-fondamentaux"><a href="categories/finance-fondamentale.html">Finance fondamentale</a></h3>
+              <p>Budget, épargne, investissement et notions financières essentielles.</p>
+              <a class="card-link" href="articles/budget-epargne-investissement.html">Lire : budget et épargne <span aria-hidden="true">→</span></a>
+            </section>
+            <section id="banque" class="category-directory-item" aria-labelledby="titre-banque">
+              <h3 id="titre-banque"><a href="categories/banque-monnaie.html">Banque et monnaie</a></h3>
+              <p>Le rôle des banques, la création monétaire et les moyens de paiement.</p>
+              <a class="card-link" href="articles/creation-monnaie-banques.html">Lire : création monétaire <span aria-hidden="true">→</span></a>
+            </section>
+            <section id="economie" class="category-directory-item" aria-labelledby="titre-economie">
+              <h3 id="titre-economie"><a href="categories/economie.html">Économie</a></h3>
+              <p>Les indicateurs et mécanismes qui aident à comprendre l’économie.</p>
+              <a class="card-link" href="articles/comprendre-inflation.html">Lire : comprendre l’inflation <span aria-hidden="true">→</span></a>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-column"><h2>Finance en clair</h2><p>Des explications structurées pour comprendre la finance, la banque et l'économie.</p></div>
+        <div class="footer-column"><h3>Explorer</h3><ul><li><a href="articles.html">Tous les articles</a></li><li><a href="categories/finance-fondamentale.html">Finance fondamentale</a></li><li><a href="categories/banque-monnaie.html">Banque et monnaie</a></li><li><a href="categories/economie.html">Économie</a></li></ul></div>
+        <div class="footer-column"><h3>Informations</h3><ul><li><a href="about.html">À propos</a></li><li><a href="sources.html">Sources et références</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><div class="container">© 2026 Finance en clair</div></div>
+    </footer>
+  </body>
+</html>

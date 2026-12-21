@@ -1,0 +1,6 @@
+# Local handoff notes can include machine-specific paths.
+PROJECT_HANDOFF.md
+
+# Operating-system files
+Thumbs.db
+.DS_Store

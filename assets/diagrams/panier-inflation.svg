@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img" aria-labelledby="titre description">
+  <title id="titre">Exemple simplifié de hausse du prix d’un panier</title>
+  <desc id="description">Le coût du même panier passe de 100 euros à 103 euros en un an, soit une hausse de 3 pour cent.</desc>
+  <rect width="760" height="280" rx="18" fill="#ffffff"/>
+  <text x="40" y="52" fill="#193247" font-family="Arial, sans-serif" font-size="18" font-weight="700">Coût du même panier</text>
+  <text x="40" y="94" fill="#65717a" font-family="Arial, sans-serif" font-size="14">Période de départ</text>
+  <rect x="40" y="112" width="420" height="52" rx="8" fill="#e5eee9"/>
+  <rect x="40" y="112" width="300" height="52" rx="8" fill="#38766d"/>
+  <text x="55" y="145" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="700">100 €</text>
+  <text x="40" y="204" fill="#65717a" font-family="Arial, sans-serif" font-size="14">Un an plus tard</text>
+  <rect x="40" y="222" width="420" height="40" rx="8" fill="#e5eee9"/>
+  <rect x="40" y="222" width="309" height="40" rx="8" fill="#193247"/>
+  <text x="55" y="248" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">103 €</text>
+  <rect x="535" y="112" width="175" height="92" rx="14" fill="#f6f4ee"/>
+  <text x="622" y="151" text-anchor="middle" fill="#38766d" font-family="Georgia, serif" font-size="32" font-weight="700">+3 %</text>
+  <text x="622" y="179" text-anchor="middle" fill="#193247" font-family="Arial, sans-serif" font-size="13">en un an</text>
+</svg>
