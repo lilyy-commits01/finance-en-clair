@@ -2,6 +2,10 @@
 
 Blog éducatif francophone consacré à la finance, à la banque et à l'économie. Le projet est un **travail en cours** : les pages et les trois articles publiés dans ce dépôt constituent une première base, pas une couverture complète des sujets financiers.
 
+## Site en ligne
+
+La version actuellement déployée est disponible sur [finance-en-clair-two.vercel.app](https://finance-en-clair-two.vercel.app). Le contenu du blog reste en cours de développement.
+
 ## Consulter le site en local
 
 Ouvrir `index.html` dans un navigateur, ou lancer un serveur statique depuis la racine du projet. Par exemple, avec Python :
@@ -48,6 +52,6 @@ node --check scripts\check-site.js
 
 Les articles ont un but pédagogique et ne constituent pas des conseils financiers personnalisés. Les exemples simplifiés sont identifiés dans le contenu; consulter les sources citées pour le contexte et les informations actualisées.
 
-## Publication
+## Déploiement
 
-Le projet est un site statique HTML/CSS/JavaScript/SVG, prévu pour GitHub Pages. Les liens internes sont relatifs pour fonctionner à la racine ou dans un sous-chemin de projet. Suivre `DEPLOYMENT.md` pour configurer Pages après avoir choisi le dépôt et vérifié le contenu public.
+Le projet est un site statique HTML/CSS/JavaScript/SVG. Une version est déjà déployée sur Vercel à l'adresse ci-dessus. Les nouveaux commits mettront le site à jour automatiquement uniquement si le projet Vercel est relié à ce dépôt GitHub. Consulter `DEPLOYMENT.md` pour les détails et l'option GitHub Pages.

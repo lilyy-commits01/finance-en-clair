@@ -1,8 +1,16 @@
-# Préparer la publication sur GitHub Pages
+# Déploiement du site
 
-Le site est un site statique : HTML, CSS, JavaScript et SVG. Il ne nécessite ni serveur applicatif ni dépendance à installer.
+Le site est statique : HTML, CSS, JavaScript et SVG. Il ne nécessite ni serveur applicatif ni dépendance à installer.
 
-## Publication depuis GitHub
+## Déploiement actuel : Vercel
+
+La version en ligne fournie pour le projet est <https://finance-en-clair-two.vercel.app>.
+
+Pour que les prochains envois sur GitHub mettent automatiquement le site à jour, vérifier dans les paramètres du projet Vercel que le dépôt `lilyy-commits01/finance-en-clair` est connecté et que la branche `main` est la branche de production. Cette connexion n'a pas été vérifiée ici.
+
+## Option : GitHub Pages
+
+Pour utiliser GitHub Pages à la place de Vercel :
 
 1. Placer les fichiers du site à la racine d’un dépôt GitHub et pousser la branche principale.
 2. Dans le dépôt, ouvrir **Settings → Pages**.
