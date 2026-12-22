@@ -4,7 +4,7 @@ Blog éducatif francophone consacré à la finance, à la banque et à l'économ
 
 ## Site en ligne
 
-La version actuellement déployée est disponible sur [finance-en-clair-two.vercel.app]([https://finance-en-clair-two.vercel.app](https://finance-en-clair-1z8k.vercel.app/)). Le contenu du blog reste en cours de développement.
+La version actuellement déployée est disponible sur (https://finance-en-clair-1z8k.vercel.app/)). Le contenu du blog reste en cours de développement.
 
 ## Consulter le site en local
 
