@@ -7,6 +7,7 @@
     <title>Qu’est-ce que l’inflation ? | Finance en clair</title>
     <link rel="stylesheet" href="../css/style.css">
     <script src="../js/main.js" defer></script>
+    <script src="../js/inflation-calculator.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -56,6 +57,7 @@
             <ol>
               <li><a href="#definition">Ce que signifie l’inflation</a></li>
               <li><a href="#mesure">Comment elle est mesurée</a></li>
+              <li><a href="#calculateur-inflation">Estimer l’effet de l’inflation</a></li>
               <li><a href="#ressenti">Pourquoi chacun la ressent différemment</a></li>
               <li><a href="#a-retenir">Les points essentiels</a></li>
             </ol>
@@ -75,6 +77,38 @@
               <figcaption>Exemple pédagogique : comparer le coût d’un même panier à un an d’intervalle.</figcaption>
             </figure>
             <p>À titre d’exemple, si un panier coûte 100 € une année et 103 € au même moment l’année suivante, son coût a augmenté de 3 % sur cette période. Il s’agit d’un exemple simplifié : les indices officiels reposent sur des paniers et des méthodes statistiques beaucoup plus détaillées.</p>
+          </section>
+
+          <section id="calculateur-inflation">
+            <h2>Estimer l’effet de l’inflation</h2>
+            <p>Découvrez comment un taux annuel constant ferait évoluer le prix d’un panier au fil du temps. Modifiez les valeurs pour comparer différents scénarios.</p>
+            <div class="inflation-calculator" data-inflation-calculator>
+              <form id="formulaire-calculateur-inflation">
+                <div class="inflation-calculator-fields">
+                  <div class="inflation-calculator-field">
+                    <label for="montant-inflation">Prix de départ (€)</label>
+                    <input id="montant-inflation" name="montant" type="number" min="0.01" max="1000000000" step="0.01" value="100" required>
+                  </div>
+                  <div class="inflation-calculator-field">
+                    <label for="taux-inflation">Taux annuel (%)</label>
+                    <input id="taux-inflation" name="taux" type="number" min="-99.99" max="100" step="0.01" value="3" required>
+                  </div>
+                  <div class="inflation-calculator-field">
+                    <label for="duree-inflation">Durée (années)</label>
+                    <input id="duree-inflation" name="duree" type="number" min="1" max="50" step="1" value="5" required>
+                  </div>
+                </div>
+                <div class="inflation-calculator-actions">
+                  <button class="button button-primary" type="submit">Calculer</button>
+                  <button class="button button-secondary" type="reset">Réinitialiser</button>
+                </div>
+              </form>
+              <div class="inflation-calculator-result" aria-labelledby="titre-resultat-inflation">
+                <h3 id="titre-resultat-inflation">Résultat indicatif</h3>
+                <output form="formulaire-calculateur-inflation" id="resultat-inflation" aria-live="polite" aria-atomic="true"></output>
+              </div>
+              <p class="inflation-calculator-note">Cette simulation suppose un taux identique chaque année. Elle illustre un calcul composé et ne représente ni un indice officiel ni l’inflation personnelle d’un foyer.</p>
+            </div>
           </section>
 
           <section id="ressenti">

@@ -709,6 +709,85 @@ a:hover {
   font-size: 0.88rem;
 }
 
+.inflation-calculator {
+  margin-top: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-large);
+  padding: var(--space-5);
+  background: #edf1ed;
+}
+
+.inflation-calculator-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.inflation-calculator-field {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.inflation-calculator-field label {
+  color: var(--color-heading);
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.inflation-calculator-field input {
+  width: 100%;
+  min-height: 3rem;
+  border: 1px solid #8a9690;
+  border-radius: var(--radius-small);
+  padding: 0.65rem 0.75rem;
+  background: var(--color-white);
+  color: var(--color-heading);
+  font: inherit;
+}
+
+.inflation-calculator-field input:focus-visible {
+  outline-offset: 2px;
+}
+
+.inflation-calculator-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.inflation-calculator-actions .button {
+  cursor: pointer;
+  font: inherit;
+}
+
+.inflation-calculator-result {
+  margin-top: var(--space-5);
+  border-radius: var(--radius-small);
+  padding: var(--space-4);
+  background: var(--color-heading);
+  color: var(--color-white);
+}
+
+.inflation-calculator-result h3 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+}
+
+.inflation-calculator-result output {
+  display: block;
+  overflow-wrap: anywhere;
+  color: #dbe3e7;
+  font-size: 0.98rem;
+}
+
+.inflation-calculator-note {
+  margin: var(--space-3) 0 0;
+  color: var(--color-text-secondary);
+  font-size: 0.84rem;
+}
+
 .prose-content h2 {
   margin-top: 0;
   font-family: var(--font-heading);
@@ -849,6 +928,10 @@ a:hover {
   }
 
   .article-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .inflation-calculator-fields {
     grid-template-columns: 1fr;
   }
 

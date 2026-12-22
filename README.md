@@ -24,6 +24,7 @@ Node.js est requis pour lancer le vérificateur de liens et les contrôles de sy
 node scripts\check-site.js
 node --check js\main.js
 node --check js\articles.js
+node --check js\inflation-calculator.js
 node --check scripts\check-site.js
 ```
 
@@ -38,6 +39,7 @@ node --check scripts\check-site.js
 - `css/style.css` : styles partagés et responsive
 - `js/main.js` : navigation mobile
 - `js/articles.js` : recherche et filtres du catalogue
+- `js/inflation-calculator.js` : calculateur pédagogique intégré à l’article sur l’inflation
 - `assets/diagrams/panier-inflation.svg` : diagramme pédagogique original
 - `scripts/check-site.js` : contrôle local des pages, liens, ancres et métadonnées
 - `QA_REPORT.md` : résultats et limites du dernier audit qualité

@@ -28,6 +28,8 @@ Depuis la racine du dossier, exécuter :
 node scripts\check-site.js
 node --check js\main.js
 node --check js\articles.js
+node --check js\inflation-calculator.js
+node --check scripts\check-site.js
 ```
 
 Le contrôle des fichiers locaux ne vérifie pas la disponibilité future du service GitHub ni les liens externes au fil du temps. Refaire le contrôle après toute modification des pages ou de leurs liens.
